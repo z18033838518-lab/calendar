@@ -654,10 +654,10 @@ DESCRIPTION:12 月 2 日在 EMS 线下试课（用户 2026-11-30 08:28 交代）
 END:VEVENT
 BEGIN:VEVENT
 UID:mdac-result-check-20261201@muse
-DTSTAMP:20261128T093700Z
+DTSTAMP:20261130T084500Z
 DTSTART:20261130T223000Z
 DTEND:20261130T230000Z
-SUMMARY:查 MDAC 结果并保存确认页（12月1日飞吉隆坡前）
-DESCRIPTION:MDAC 已于 11 月 28 日通过代办平台提交（出境日期已改成 2026-12-30，邮箱已换 Gmail），平台 11 月 30 日自动向官网递交，预计 12 月 1 日 00:15 前出结果。12 月 1 日 08:15 深圳 ZH327 起飞前查邮箱/平台确认结果，保存确认页和截图，入境走人工柜台备查。明天 11 月 29 日不用再填一次。住宿地址：328, Jln Tun Razak, Kampung Datuk Keramat, 50400 Kuala Lumpur。
+SUMMARY:出发前最后检查：护照/MDAC回执/随身包（12月1日飞吉隆坡前）
+DESCRIPTION:MDAC 已验证通过，不用再查结果、不用再填：2026-11-30 07:37 在官网直接重填，07:52 在官网 Check Registration 核对通过（查到两个相同条目，PIN 与护照号绑定，生日 2005-03-01）。06:30 在宝安 T3 最后检查：护照原件、MDAC 回执 PDF（已下载保存）、充电宝、随身包；行李在深圳重托运，08:15 ZH327 起飞，值机/托运约 07:30 截止。入境吉隆坡走人工柜台（首次入境不能走自助）。住宿地址：328, Jln Tun Razak, Kampung Datuk Keramat, 50400 Kuala Lumpur。
 END:VEVENT
 END:VCALENDAR
