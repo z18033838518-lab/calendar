@@ -660,4 +660,12 @@ DTEND:20261130T230000Z
 SUMMARY:出发前最后检查：护照/MDAC回执/随身包（12月1日飞吉隆坡前）
 DESCRIPTION:MDAC 已验证通过，不用再查结果、不用再填：2026-11-30 07:37 在官网直接重填，07:52 在官网 Check Registration 核对通过（查到两个相同条目，PIN 与护照号绑定，生日 2005-03-01）。06:30 在宝安 T3 最后检查：护照原件、MDAC 回执 PDF（已下载保存）、充电宝、随身包；行李在深圳重托运，08:15 ZH327 起飞，值机/托运约 07:30 截止。入境吉隆坡走人工柜台（首次入境不能走自助）。住宿地址：328, Jln Tun Razak, Kampung Datuk Keramat, 50400 Kuala Lumpur。
 END:VEVENT
+BEGIN:VEVENT
+UID:fdbc4b3cbb9639960b06d178195e828a@muse
+DTSTAMP:20261202T072100Z
+DTSTART:20261203T120000Z
+DTEND:20261203T123000Z
+SUMMARY:提醒：换手机卡
+DESCRIPTION:用户 2026-12-02 15:21 微信交代：明天晚上提醒换手机卡。提醒定在 2026-12-03 20:00（北京时间/吉隆坡时间）。
+END:VEVENT
 END:VCALENDAR
