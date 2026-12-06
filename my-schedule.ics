@@ -676,22 +676,4 @@ DTEND:20261204T120000Z
 SUMMARY:写论文
 DESCRIPTION:用户 2026-12-04 17:57 微信语音交代：晚上 7 点半提醒写论文。提醒定在 2026-12-04 19:30（北京时间/吉隆坡时间）。
 END:VEVENT
-BEGIN:VEVENT
-UID:802ad1469ba1b920eb387b4f433c083d@muse
-DTSTAMP:20261205T233912Z
-DTSTART:20261230T020000Z
-DTEND:20261230T072800Z
-SUMMARY:签证跑去程大巴：TLiner LaLaport→新加坡 Golden Mile
-LOCATION:LaLaport Transportation Hub LG1, 2 Jalan Hang Tuah, Kuala Lumpur
-DESCRIPTION:TLiner 10:00，LaLaport Transportation Hub LG1（登车口在 Sushi King 与 Mee Hiris 前）→ Golden Mile Complex, Singapore（5001 Beach Road #01-12，近 Nicoll Highway MRT）。座位 1C（上层首排）。票价 RM48.34（不含保障）/ RM56.07（含 Refund Protection）。Easybook 订单已生成、停在付款前，未付款，出发前再决定订不订。退改：48 小时前最高退 80%、退入 Easybook Wallet。12 月 30 日为新柔关口高峰，大巴可能堵车，到达时间按页面平均 5 小时 28 分推算约 15:28，仅供参考。住宿：Spacepod 胶囊 2 晚约 ¥305，尚未下单；SG Arrival Card 须在抵达前 3 天内填，需新加坡住宿地址。
-END:VEVENT
-BEGIN:VEVENT
-UID:81687d5ed78fc0aabe804c8169989b93@muse
-DTSTAMP:20261205T233912Z
-DTSTART:20270101T081500Z
-DTEND:20270101T134000Z
-SUMMARY:签证跑返程火车：Shuttle＋ETS Platinum 回吉隆坡
-LOCATION:Woodlands Train Checkpoint, Singapore → KL Sentral, Kuala Lumpur
-DESCRIPTION:返程火车两段：16:15 Shuttle Tebrau，Woodlands（新加坡）→ JB Sentral 16:20（RM16.15）；17:20 ETS Platinum，JB Sentral → KL Sentral 21:40（RM122）。合计 RM138.15（KTMB 官网价；Easybook 合计 RM154.06 含保险）。订票：KTMB 官网（Shuttle 在 shuttleonline.ktmb.com.my）或 Easybook；Shuttle 票提前一个月开卖，1 月 1 日为跨年返程高峰，余票须核对。回马来西亚须重填 MDAC（入境前 3 天内），住址 328 Jln Tun Razak；本次入境起新 30 天，约 2027-01-30 到期。
-END:VEVENT
 END:VCALENDAR
