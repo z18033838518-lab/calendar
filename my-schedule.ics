@@ -837,8 +837,8 @@ UID:upm-lunch-20261231@muse
 DTSTAMP:20261230T120537Z
 DTSTART:20261231T073000Z
 DTEND:20261231T090000Z
-SUMMARY:UPM一带商场与朋友吃饭（暂按IOI City Mall）
-DESCRIPTION:2026-12-31下午三四点去UPM一带商场和朋友吃饭，暂按IOI City Mall、15:30到达，商场名待确认。12:00起床提醒，13:50从Three28出门，Ampang Park MRT布城线往Putrajaya Sentral方向到UPM站PY34，出站后Grab或T568B去商场，带伞。
+SUMMARY:IOI City Mall与朋友吃饭
+DESCRIPTION:2026-12-31下午三四点去UPM一带商场和朋友吃饭，IOI City Mall、15:30到达，用户已确认。12:00起床提醒，13:50从Three28出门，Ampang Park MRT布城线往Putrajaya Sentral方向到UPM站PY34，出站后Grab或T568B去商场，带伞。
 BEGIN:VALARM
 TRIGGER:-PT210M
 ACTION:DISPLAY
